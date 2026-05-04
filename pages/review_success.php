@@ -81,7 +81,6 @@ body {
         Happy cooking :
     </div>
 
-    <!-- 🔥 FIX DI SINI -->
     <button class="btn" onclick="goDetail()">Continue</button>
 
 </div>

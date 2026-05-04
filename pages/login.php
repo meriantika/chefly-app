@@ -79,7 +79,6 @@ $error = $_GET['error'] ?? '';
                 <p class="error-text">Semua field wajib diisi</p>
             <?php endif; ?>
 
-            <!-- 🔥 TAMBAHAN DI SINI -->
             <?php if ($error == 'not_verified'): ?>
                 <p class="error-text">Akun belum diverifikasi</p>
             <?php endif; ?>

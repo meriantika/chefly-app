@@ -81,7 +81,6 @@ $result = mysqli_query($conn, "SELECT * FROM categories");
             margin-top: auto;
         }
 
-        /* 🔥 BUTTON FIX */
         .continue-btn {
             display: block;
             width: 85%;
@@ -125,7 +124,6 @@ $result = mysqli_query($conn, "SELECT * FROM categories");
         <form action="../auth/save_cuisine.php" method="POST">
             <input type="hidden" name="selected" id="selected">
 
-            <!-- 🔥 FIX BUTTON -->
             <button type="submit" class="continue-btn">
                 Continue
             </button>
