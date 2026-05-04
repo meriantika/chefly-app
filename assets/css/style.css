@@ -1,0 +1,370 @@
+/* ============================= */
+/* RESET */
+/* ============================= */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f9f9f9;
+}
+
+/* ============================= */
+/* MOBILE CONTAINER */
+/* ============================= */
+.mobile-container {
+    max-width: 375px;
+    margin: auto;
+    background: #fff;
+    border-radius: 25px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+.hero {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.hero img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 25px 25px 0 0;
+}
+
+/* OVERLAY TEXT (HOME) */
+.overlay {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff7a45;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #eee;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.header h3 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.back {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 500;
+}
+
+.back .arrow {
+    font-size: 16px;
+}
+
+/* ============================= */
+/* AVATAR */
+/* ============================= */
+.avatar-group {
+    position: relative;
+    height: 130px;
+    margin-top: 5px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    position: absolute;
+    object-fit: cover;
+    border: 3px solid white;
+}
+
+.a1 { top: 10px; left: 40%; }
+.a2 { top: 50px; left: 10%; }
+.a3 { top: 40px; right: 10%; }
+.a4 { top: 80px; left: 30%; }
+.a5 { top: 70px; right: 30%; }
+
+/* ============================= */
+/* CONTENT */
+/* ============================= */
+.content {
+    padding: 20px;
+    text-align: center;
+    overflow-y: auto;
+}
+
+/* ============================= */
+/* TEXT */
+/* ============================= */
+.title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.desc {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* ============================= */
+/* FORM */
+/* ============================= */
+form {
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+/* ============================= */
+/* INPUT */
+/* ============================= */
+.input-field {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-radius: 20px;
+    border: none;
+    background: #f3f3f3;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.input-field:focus {
+    background: #fff;
+    border: 1px solid #ff7a45;
+}
+
+.input-field.error {
+    border: 1px solid red;
+    background: #fff;
+}
+
+.error-text {
+    color: red;
+    font-size: 12px;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+/* ============================= */
+/* BUTTON */
+/* ============================= */
+.btn-primary,
+.btn-social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    padding: 10px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-bottom: 50px auto 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #ff7a45;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #e86830;
+}
+
+.btn-social.apple {
+    background: #000;
+    color: #fff;
+}
+
+.btn-social.google {
+    background: #f1f1f1;
+    color: #333;
+}
+
+/* ============================= */
+/* ICON */
+/* ============================= */
+.icon {
+    width: 18px;
+    height: 18px;
+}
+
+/* ============================= */
+/* LOGIN LINK */
+/* ============================= */
+.login-link {
+    font-size: 13px;
+    margin-top: 15px;
+    color: #777;
+}
+
+.login-link a {
+    color: #ff7a45;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ============================= */
+/* FIX HERO */
+/* ============================= */
+.hero img {
+    object-position: center 35% !important;
+}
+
+.overlay {
+    top: 45px !important;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+/* ============================= */
+/* EXTRA */
+/* ============================= */
+.success-text {
+    color: green;
+    font-size: 13px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* OTP */
+.otp-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.otp-input {
+    width: 45px;
+    height: 50px;
+    text-align: center;
+    font-size: 20px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+.otp-input:focus {
+    border: 2px solid #ff7a45;
+}
+
+.resend {
+    color: #ff7a45;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background:white;
+    margin: 50% auto;
+    padding:20px;
+    border-radius:20px;
+    width:90%;
+    text-align:center;
+}
+
+.stars span {
+    font-size:30px;
+    color:#ccc;
+    cursor:pointer;
+}
+
+.stars span.active {
+    color:#ff7a45;
+}
+
+textarea {
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    margin-top:15px;
+}
+
+/* ============================= */
+/* WELCOME SCREEN ADDITION */
+/* ============================= */
+
+.welcome-screen {
+    background: linear-gradient(135deg, #ff7a45, #ff9a5c);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-content {
+    text-align: center;
+    animation: fadeIn 1s ease;
+}
+
+.welcome-brand {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.welcome-tagline {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
